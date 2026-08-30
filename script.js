@@ -56,9 +56,7 @@ const MANUAL_COORDINATES = {
 };
 
 // Satukan koordinat manual ke TOUR_DATA tanpa mengubah data scene.
-Object.entries(MANUAL_COORDINATES).forEach(([id, coords]) => {
-  if (typeof TOUR_DATA !== 'undefined' && TOUR_DATA[id]) TOUR_DATA[id].coordinates = coords;
-});
+
 
 /* ================================================================
    LOGIKA HOTSPOT MANUAL — TANPA DATABASE
