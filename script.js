@@ -55,7 +55,7 @@ const MANUAL_COORDINATES = {
   wgpDinopark:   { lat: -7.0900, lng: 112.5600 }
 };
 
-// Satukan koordinat manual ke TOUR_DATA tanpa mengubah data scene.
+
 
 
 /* ================================================================
